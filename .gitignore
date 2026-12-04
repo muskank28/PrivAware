@@ -1,0 +1,62 @@
+# Virtual environment
+venv/
+
+# Tracker Radar full repo (too large)
+data/tracker-radar/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables (keep API keys safe)
+.env
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQLite cache database
+*.db
+*.db-shm
+*.db-wal
+cache/
+
+# Pytest cache
+.pytest_cache/
+
+# Playwright browsers
+playwright-browsers/
+
+# Node modules (React frontend)
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# Windows specific
+desktop.ini
+# Scan output (folder kept via .gitkeep)
+output/*
+!output/.gitkeep
+
+node_modules/
+dist/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+cache/*.db
+*.log
+*.zip
+data/tracker-radar/
+output/*
+!output/.gitkeep

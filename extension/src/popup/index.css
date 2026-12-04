@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+/* Light (default) */
+:root {
+  color-scheme: light dark;
+  --canvas: #F4F3EE;
+  --canvas-soft: #FAF9F5;
+  --ink: #131A36;
+  --ink-soft: #2A3154;
+  --ink-mute: #6B7290;
+  --line: #E4E2D8;
+  --line-soft: #EEEDE5;
+  --iris-600: #4A58A0;
+  --iris-50: #ECEEF8;
+  --dot-color: rgba(19, 26, 54, 0.20);
+}
+
+/* Dark: follows the browser setting. Cards (#272B38) are lighter than the
+   page (#1E212B) and lines (#3F4558) are lighter than both. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #1E212B;
+    --canvas-soft: #272B38;
+    --ink: #EDEDF0;
+    --ink-soft: #C5C7D3;
+    --ink-mute: #959AB0;
+    --line: #3F4558;
+    --line-soft: #323747;
+    --iris-600: #8B93F0;
+    --iris-50: rgba(139, 147, 240, 0.16);
+    --dot-color: rgba(190, 198, 235, 0.16);
+  }
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-canvas-soft: var(--canvas-soft);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-mute: var(--ink-mute);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --color-iris-50: var(--iris-50);
+  --color-iris-500: #5B6BB8;
+  --color-iris-600: var(--iris-600);
+
+  --font-sans: 'Inter Variable', 'Inter', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--canvas);
+  background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
